@@ -1,0 +1,73 @@
+Summary of Qualifications
+AI Engineer & Data Scientist with 6 years of experience delivering production-grade Machine Learning, NLP, and Generative AI solutions for enterprise clients.
+Specialized in building end-to-end AI systems, fine-tuning LLMs, and transforming complex data into actionable insights to improve accuracy, automate workflows, and reduce operational costs.
+Core Skills: Machine Learning, Deep Learning, NLP (NER, Sentiment, Topic Modeling), Clustering, Recommendation Systems, Classification, Regression, Optimization, Generative AI
+Tools & Platforms: Python, SQL, TensorFlow, Keras, PyTorch, Scikit-Learn, SpaCy, NLTK, Hugging Face, Pandas, NumPy, Flask, FastAPI, Databricks, LangChain, OpenAI, AWS, GCP, Chroma, FAISS, Selenium, Git
+Projects Experience
+Claim Misclassification & Overcharge Detection (BERT + LLMs)
+
+Overview: Developed an AI solution to detect misclassified repair claim items (fixed-charge vs line-item), reducing potential overpayment risks in insurance processing.
+
+Approach: Built a BERT-based classifier and later enhanced performance using LLaMA and GPT-4 for improved contextual understanding and anomaly detection.
+
+Impact: Automated manual audit checks and significantly improved the accuracy and efficiency of claim review processes for the client.
+
+Sales Feedback System (Transformer-Based NLP)
+
+Overview: Enhanced the client’s sales feedback categorization pipeline using state-of-the-art Transformer models.
+
+Approach: Fine-tuned a Hugging Face Transformer model on domain-specific feedback data to classify themes, sentiment, and issues.
+
+Impact: Achieved 95% accuracy on the validation dataset, improving feedback quality, consistency, and automation across business teams.
+
+Market Intelligence Engine (NLP + Unstructured Data Analysis)
+
+Overview: Built a market intelligence engine to analyze large volumes of unstructured text data and extract actionable competitive insights.
+
+Approach: Implemented NER, clustering, sentiment analysis, and relationship extraction using SpaCy, NLTK, and Scikit-Learn; automated data collection using BeautifulSoup and Selenium.
+
+Impact: Reduced manual analysis effort and enabled faster identification of market trends and business opportunities.
+
+Answer Grading System (NLP + CNN + Doc2Vec)
+
+Overview: Created an automated grading system for long-form essays and short answers to improve assessment speed and accuracy.
+
+Approach: Used Doc2Vec embeddings for short answers and a CNN-based classifier for essay evaluation.
+
+Impact: Replaced third-party tools, reducing operational cost by 50% and improving grading accuracy from 78% to 94%.
+
+Patient Engagement Enhancement (LSTM-Based Prediction Model)
+
+Overview: Developed a time-series model to improve patient engagement by predicting intervention needs earlier.
+
+Approach: Designed and trained an LSTM model on historical patient data to capture long-term behavioral patterns.
+
+Impact: Reduced intervention timelines from multiple weeks to 2 weeks, enhancing overall care efficiency.
+
+Spoken Fluency Assessment API (Speech + Deep Learning)
+
+Overview: Built an automated speech fluency scoring system for real-time evaluation.
+
+Approach: Developed a CNN-LSTM hybrid model for temporal and spectral analysis of speech.
+
+Impact: Achieved 80% accuracy on proprietary datasets and deployed the system as an API using Flask for real-time integration.
+
+AI Tutor – LLM-Powered Conversational Learning (RAG + OpenAI)
+
+Overview: Built a prototype AI tutor personalized to user questions; shortlisted for the Bihar Innovation Challenge 2023.
+
+Approach: Integrated OpenAI models with LangChain and RAG using Chroma for vector search to retrieve domain-relevant responses.
+
+Impact: Demonstrated scalable GenAI capabilities for personalized learning and content retrieval.
+
+Publications
+
+Abhiram Kumar Singh and C. Chandra Sekhar. “A Two-Stage Conditional Random Field Model Based Framework for Multi-Label Classification.”
+7th International Conference on Pattern Recognition and Machine Intelligence (PReMI), 2017.
+
+Education
+
+M.S. (By Research), Indian Institute of Technology Madras, Chennai
+Coursework & research completed; thesis under supervisor review before submission.
+
+Bachelors in Engineering, Visvesvaraya Technological University, Belagavi
